@@ -1,0 +1,20 @@
+img{
+  size: 40px;}
+  
+body {
+  background-color: darkgray;
+}
+
+.btn:hover{
+  background-color: sandybrown;
+  border-radius: 10px;
+  border-right-color: darkgray;
+  background-color: darkgrey;
+  border-radius: 400px;
+}
+.card {
+  background-color: lightgray;
+  border-radius: 30px;
+  border-right: 30px;
+  border-color: gray;
+}
